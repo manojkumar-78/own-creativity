@@ -1,0 +1,84 @@
+.con1{
+border: 2px solid salmon;
+width: 500px;
+height: 335px;
+background-image: url(image/kod.jpg);
+background-position: center;
+background-size: 100%;
+background-repeat: non-repeat;
+opacity: 0.7;
+
+}
+.card{
+    border: 5px solid rgb(253, 252, 252);
+    width: 500px;
+    height: 400px;
+    background-color: rgb(162, 157, 154);
+    border-radius: 20px;
+}
+.card img{
+    width: 400px;
+    height: 350px;
+    margin: top 30px;
+    border-radius: 20px;
+    padding-top: 5%;
+
+}
+.base{
+    border: 5px solid rgb(245, 244, 244);
+    width: 500px;
+    height: 400px;
+    background-color: rgb(162, 157, 154);
+    border-radius: 20px;
+
+    
+}
+.base img{
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    padding: 5%;
+
+}
+.sanandres{
+    border: 5px solid rgb(240, 239, 239);
+    width: 500px;
+    height: 400px;
+    background-color: rgb(162, 157, 154);
+    border-radius: 20px;}
+.sanandres img{
+     width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    padding: 5%;
+
+}
+.koli{
+    border: 5px solid rgb(242, 243, 245);
+    width: 500px;
+    height: 400px;
+    background-color:rgb(162, 157, 154);
+    border-radius: 20px;
+}
+.koli img{
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    padding: 5%;
+}
+.royce{
+    border: 5px solid rgb(252, 253, 253);
+    width: 500px;
+    height: 400px;
+    background-color: rgb(162, 157, 154);
+    border-radius: 20px;
+
+}
+.royce img{
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    padding: 5%;
+
+}
+
